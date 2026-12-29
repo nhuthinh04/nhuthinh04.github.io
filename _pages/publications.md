@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Peer-reviewed conference papers, preprints, and manuscripts in preparation.
+description: Peer-reviewed conference papers, preprints, submitted journal manuscripts, and work in preparation.
 nav: true
 nav_order: 2
 ---

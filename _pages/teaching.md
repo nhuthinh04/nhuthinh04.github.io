@@ -2,14 +2,14 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Teaching assistant for the AI for Scientific and Engineering short course at AiRA Lab, HUST.
+description: Teaching assistant for the AI for Science and Engineering short course at AiRA Lab, HUST.
 nav: true
 nav_order: 3
 ---
 
 ### Teaching Assistant
 
-#### **AI for Scientific and Engineering: Short Course (AI4SE)**
+#### **AI for Science and Engineering: Short Course (AI4SE)**
 
 - **Role:** Teaching Assistant
 - **Institution:** AiRA Lab, Hanoi University of Science and Technology (HUST)

@@ -1,0 +1,124 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+// ---------------------------------------------------------------------------
+// Site styles. Everything above is a copy of al_folio_core 1.0.15
+// assets/css/main.scss; re-copy it when that gem is upgraded.
+// ---------------------------------------------------------------------------
+
+/* Darker, slightly heavier secondary text */
+:root {
+  --global-text-color-light: #555555;
+}
+
+.post-description,
+.hero-text .keywords,
+.hero-affil,
+.work-card .meta,
+.dir-card .tag,
+.blog-intro,
+.blog-meta,
+.social .contact-note {
+  font-weight: 400;
+}
+
+/* Smaller social icons at the bottom of the About page */
+.social .contact-icons {
+  font-size: 1.7rem;
+}
+
+.social .contact-icons a img {
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-bottom: 0;
+}
+
+.social .contact-icons a svg {
+  width: 1.7rem;
+  height: 1.9rem;
+  margin-bottom: 0;
+}
+
+.social .contact-icons a svg image {
+  width: 1.7rem;
+  height: 1.7rem;
+}
+
+/* Flat CV page, matching the section style of the other pages */
+.cv .card {
+  margin-top: 2.2rem !important;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* The theme's .p-3 padding is !important inside a cascade layer, so only an
+   earlier layer can override it. */
+@layer base {
+  .cv .card {
+    padding: 0 !important;
+  }
+}
+
+.cv .card .card-title {
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  font-size: 1.5rem;
+}
+
+.cv .card .card-text,
+.cv .card td.font-weight-light {
+  color: var(--global-text-color);
+}
+
+.cv .card td.font-weight-light,
+.cv .card h6:not(.font-weight-bold) {
+  font-weight: 400;
+}
+
+.cv .card .list-group-item {
+  padding-right: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.cv table.table-cv tr,
+.cv table.table-cv td {
+  border: 0;
+}
+
+.cv .date-column {
+  transform: translateY(-5px);
+}
