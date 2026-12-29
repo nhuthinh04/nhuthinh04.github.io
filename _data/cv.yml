@@ -85,6 +85,15 @@ cv:
           - Evaluated trajectory-tracking algorithms for parallel mechanisms.
 
     Publications:
+      - title: "Dual Physics-Informed Neural Networks for Topology Optimization of Laminated Composite Plates under First-Order Shear Deformation Theory"
+        authors:
+          - Thinh Nguyen-Nhu
+          - Phuong Thao Thai
+          - Sy-Ngoc Nguyen (corresponding)
+          - Chien Truong-Quoc (corresponding)
+        publisher: Submitted to a journal
+        releaseDate: 2026-12-29
+
       - title: "Multiple Kresling Origami Designs for One Target Energy Curve: Inverse Design with a Multi-Branch Physics-Informed Neural Network"
         authors:
           - Thinh Nguyen-Nhu
