@@ -125,7 +125,7 @@ Across scales I ask one question: how does a structure's geometry shape its ener
     <p class="desc">Forced vibration, bifurcation diagrams, and basins of attraction.</p>
   </div>
   <div class="work-card">
-    <a href="{{ '/projects/6_project/' | relative_url }}"><video class="thumb" src="{{ '/assets/video/kresling_array_4cell.mp4' | relative_url }}" autoplay loop muted playsinline preload="metadata"></video></a>
+    <a href="{{ '/projects/6_project/' | relative_url }}"><video class="thumb" src="{{ '/assets/video/kresling_mag_arm_s_shape.mp4' | relative_url }}" autoplay loop muted playsinline preload="metadata"></video></a>
     <h3><a href="{{ '/projects/6_project/' | relative_url }}">Magnetically Actuated Kresling Origami</a></h3>
     <p class="meta">In preparation · ICOMMA 2027</p>
     <p class="desc">Bar-and-hinge model with magnetic actuation, including addressable arrays and stacks.</p>
