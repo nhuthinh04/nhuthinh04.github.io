@@ -21,30 +21,14 @@ related_publications: true
 
 All animations come from simulations with a 3D bar-and-hinge model, six magnetic particles on a rigid plate, RK4 time integration, and an assumed damping ratio of 10%. Open a video full screen to read the plots.
 
-**Single cell**
+**Folding and addressing**
 
 <div class="vgrid">
   <figure><video src="{{ '/assets/video/kresling_mag_fold_open.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Two 85 mT field pulses fold and reopen the cell. It keeps its state when the field is off.</figcaption></figure>
-  <figure><video src="{{ '/assets/video/kresling_mag_pulse_threshold.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>A 52 mT pulse folds the cell, a 44 mT pulse does not (0.1 s pulses).</figcaption></figure>
-  <figure><video src="{{ '/assets/video/kresling_mag_plate_tilt.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Under a 50 mT rotating field the top plate tilts and follows the field. The 1.4° tilt is drawn 8 times larger.</figcaption></figure>
-</div>
-
-**Two layers**
-
-<div class="vgrid">
   <figure><video src="{{ '/assets/video/kresling_mag_two_layers.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>One uniform field addresses each layer: nine pulses of 35 to 95 mT visit all four open and folded states.</figcaption></figure>
-  <figure><video src="{{ '/assets/video/kresling_mag_pulse_order.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>The order of two 60 mT pulses sets the final state.</figcaption></figure>
 </div>
 
-**Comparison with the experiments of Wu et al. (PNAS, 2021)**
-
-<div class="vgrid">
-  <figure><video src="{{ '/assets/video/kresling_mag_bending_two_unit.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Two-unit samples: the predicted tilt of the top plate is within 5° of the measurement.</figcaption></figure>
-  <figure><video src="{{ '/assets/video/kresling_mag_chain_stretch.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>A rotating field stretches a 12-cell chain step by step: +8.6 cm after 7 s, measured +8.1 cm.</figcaption></figure>
-  <figure><video src="{{ '/assets/video/kresling_mag_chain_contract.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Reversing the rotation contracts the chain too far: 3.9 cm shorter than the folded chain at rest, measured 0.</figcaption></figure>
-</div>
-
-**Bending arms**
+**Bending arms, compared with the experiments of Wu et al. (PNAS, 2021)**
 
 <div class="vgrid">
   <figure><video src="{{ '/assets/video/kresling_mag_arm_bend.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Open cells move the bending point along the arm. The model bends too easily in weak fields (10 mT: 66°, measured 21°).</figcaption></figure>
@@ -52,6 +36,8 @@ All animations come from simulations with a 3D bar-and-hinge model, six magnetic
   <figure><video src="{{ '/assets/video/kresling_mag_arm_s_shape.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>Alternating moments give an S-shaped 18-cell arm that bends in every direction.</figcaption></figure>
   <figure><video src="{{ '/assets/video/kresling_mag_arm_curl.mp4' | relative_url }}" controls autoplay loop muted playsinline preload="metadata"></video><figcaption>The same arm curls into a ring. The lifting stage of the experiment is not simulated.</figcaption></figure>
 </div>
+
+Against the same experiments, the predicted tilt of two-unit samples is within 5° of the measurement. A 12-cell chain stretches by 8.6 cm under a rotating field (measured 8.1 cm), but contracts too far when the rotation is reversed.
 
 ### Problem
 Embedding magnetic moments in origami facets allows wireless, untethered actuation by an external field. Modeling the resulting three-dimensional multi-body dynamics needs a structural model that is accurate for folding and fast enough for dynamic simulation.
