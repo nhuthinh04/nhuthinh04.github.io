@@ -193,10 +193,14 @@ cv:
         keywords: "Academic research, Scientific literature & writing in English, LaTeX typesetting, Research presentations"
 
     References:
+      - name: Chien Truong-Quoc, PhD
+        icon: fa-solid fa-user-tie
+        reference: "Lecturer, School of Mechanical Engineering, HUST. Email: chien.truongquoc@hust.edu.vn"
+
       - name: Thao Thai Phuong, PhD
         icon: fa-solid fa-user-tie
         reference: "Lecturer, School of Mechanical Engineering, HUST. Email: thao.thaiphuong@hust.edu.vn"
 
-      - name: Chien Truong-Quoc, PhD
+      - name: Sy-Ngoc Nguyen, PhD
         icon: fa-solid fa-user-tie
-        reference: "Lecturer, School of Mechanical Engineering, HUST. Email: chien.truongquoc@hust.edu.vn"
+        reference: "Lecturer, Ho Chi Minh City University of Technology (HCMUT), Vietnam National University Ho Chi Minh City. Email: nguyensyngoc@hcmut.edu.vn"
