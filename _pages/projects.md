@@ -14,10 +14,10 @@ display_categories: [Origami Metamaterials, AI for Science and Engineering]
   .proj-thumb { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: contain; background: #fff; border: 1px solid var(--global-divider-color); border-radius: 4px; }
   .proj-text h3 { margin: 0 0 0.35rem; font-size: 1.1rem; line-height: 1.3; }
   .proj-text p { margin: 0; font-size: 0.93rem; }
-  .proj-thumb-empty { background: #f4f4f4; }
+  .proj-thumb-empty { display: flex; align-items: center; justify-content: center; font-size: 0.85rem; color: var(--global-text-color-light); }
   @media (max-width: 640px) {
     .proj-row { grid-template-columns: 1fr; }
-    .proj-thumb-empty { display: none; }
+    .proj-media:has(> .proj-thumb-empty) { display: none; }
   }
 </style>
 
@@ -39,7 +39,7 @@ display_categories: [Origami Metamaterials, AI for Science and Engineering]
 {%- elsif project.img %}
 <a href="{{ project.url | relative_url }}"><img class="proj-thumb" src="{{ project.img | relative_url }}" alt="{{ project.title | escape }}" loading="lazy"></a>
 {%- else %}
-<div class="proj-thumb proj-thumb-empty" aria-hidden="true"></div>
+<div class="proj-thumb proj-thumb-empty">Figure coming soon</div>
 {%- endif %}
 </div>
 <div class="proj-text">
