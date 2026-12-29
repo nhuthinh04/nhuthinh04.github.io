@@ -25,12 +25,14 @@
     \firstnamestyle{\@firstname}~\lastnamestyle{\@lastname}\par
     \vspace{0.5em}
     \addressstyle{\@addressstreet}\par
-    \vspace{0.3em}
-    \addressstyle{\emailsymbol\emaillink{\@email}\quad
-    \collectionloop{phones}{\csname\collectionloopkey phonesymbol\endcsname\collectionloopitem}}\par
-    \vspace{0.2em}
-    \addressstyle{\href{https://orcid.org/0009-0002-8653-2368}{\faOrcid~0009-0002-8653-2368}%
-    \quad\href{https://nhuthinh04.github.io/}{\faGlobe~nhuthinh04.github.io}}\par
+    \vspace{0.5em}
+    % Contact details on one line, evenly spaced
+    \newcommand*{\cvitemlink}[3]{\mbox{\href{#1}{#2\hspace{0.4em}#3}}}
+    \addressstyle{%
+        \cvitemlink{mailto:nhuthinh2004@gmail.com}{\faEnvelope}{nhuthinh2004@gmail.com}\hspace{1.6em}%
+        \cvitemlink{tel:+84329000482}{\faPhone}{0329 000 482}\hspace{1.6em}%
+        \cvitemlink{https://nhuthinh04.github.io/}{\faGlobe}{nhuthinh04.github.io}\hspace{1.6em}%
+        \cvitemlink{https://orcid.org/0009-0002-8653-2368}{\faOrcid}{0009-0002-8653-2368}}\par
 \end{center}
 \makeatother
 \vspace{-0.5em}
@@ -115,8 +117,8 @@ My research focuses on the computational design of complex, reconfigurable struc
 \interlinepenalty=0
 \section{Skills}
 \cvitem{Programming}{Python, PyTorch, JAX, MATLAB/Simulink, C/C++}
-\cvitem{Machine Learning}{Physics-Informed Machine Learning (PIML), Operator Learning, Kolmogorov–Arnold Networks (KAN), Generative Modeling (VAE, Diffusion), CNN, Graph Neural Networks (GNN)}
-\cvitem{Molecular Dynamics}{Molecular Dynamics (MD) Simulation, Metadynamics, cadnano, tacoxDNA, oxDNA}
+\cvitem{Machine Learning}{Physics-Informed Machine Learning (PIML), Operator Learning, Graph Neural Networks (GNN), Kolmogorov–Arnold Networks (KAN), Generative Modeling (VAE, Diffusion), CNN}
+\cvitem{Molecular Dynamics}{Molecular Dynamics (MD) Simulation, Metadynamics, caDNAno, tacoxDNA, oxDNA}
 \cvitem{Mathematical Tools}{Optimization, Mathematical modeling of dynamical systems, Numerical simulation, Newton-Physics open-source simulation engine, Nonlinear system analysis, FEA}
 \cvitem{Misc.}{Academic research, Reading scientific literature and writing in English, LaTeX typesetting, research presentations}
 
