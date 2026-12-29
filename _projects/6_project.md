@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Magnetically Actuated Kresling Origami Dynamics
-description: Spatial dynamic modeling of magnetically actuated Kresling origami with a bar-and-hinge framework and the Newton-Physics engine.
+description: Spatial dynamic modeling of magnetically actuated Kresling origami with a bar-and-hinge framework and RK4 time integration.
 video: assets/video/kresling_mag_arm_s_shape.mp4
 importance: 5
 category: Origami Metamaterials
@@ -59,5 +59,6 @@ Embedding magnetic moments in origami facets allows wireless, untethered actuati
 ### Approach
 - **Spatial bar-and-hinge network.** Panel stretching, facet bending, and crease folding are represented by bars and hinges.
 - **Magnetic actuation.** Torques and forces from distributed magnetic moments in an external field are coupled to the structural model.
-- **Newton-Physics simulation.** The model is implemented in the open-source Newton-Physics engine.
+- **Time integration.** The equations of motion are solved with a fourth-order Runge–Kutta (RK4) scheme.
+- **Single-unit comparison.** The open-source Newton-Physics engine is used only to compare results for a single unit.
 - **Addressable arrays.** Because the field direction relative to each magnetic moment sets the torque, a sequence of field pulses can fold or open individual cells in arrays and stacks.

@@ -73,7 +73,7 @@ cv:
         highlights:
           - Modeled nonlinear dynamic behaviors of Kresling origami and constructed bifurcation diagrams under harmonic excitation.
           - Formulated Physics-Informed Neural Network (PINN) algorithms for the inverse design of Kresling structures as part of undergraduate thesis research.
-          - Perform numerical dynamic modeling of Magnetically Actuated Kresling Origami combining magnetic actuation with a bar-and-hinge framework and the open-source Newton-Physics environment.
+          - Model the dynamics of Magnetically Actuated Kresling Origami with a bar-and-hinge framework solved by RK4; compare single-unit results with Newton-Physics.
 
       - company: Project XYaZ Lab, HUST
         position: Undergraduate Student Researcher
