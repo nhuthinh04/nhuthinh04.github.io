@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://nhuthinh04.github.io/thinhnguyennhu/sitemap.xml
+Sitemap: https://nhuthinh04.github.io/sitemap.xml

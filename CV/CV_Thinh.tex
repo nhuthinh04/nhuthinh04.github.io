@@ -1,5 +1,4 @@
 \documentclass[11pt,a4paper,sans]{moderncv}
-\usepackage{graphicx}
 
 % CV style and color configuration
 \moderncvstyle[nosymbols]{banking}
@@ -19,28 +18,22 @@
 \address{Hanoi University of Science and Technology, Hanoi, Vietnam}{}{}
 \email{nhuthinh2004@gmail.com}
 \phone{0329 000 482}
-\providecommand{\orcid}[1]{\def\@orcid{#1}}
-\orcid{0009-0002-8653-2368}
 \begin{document}
 
 \makeatletter
-\noindent
-\begin{minipage}[c]{0.78\textwidth}
-    \raggedright
+\begin{center}
     \firstnamestyle{\@firstname}~\lastnamestyle{\@lastname}\par
     \vspace{0.5em}
     \addressstyle{\@addressstreet}\par
     \vspace{0.3em}
     \addressstyle{\emailsymbol\emaillink{\@email}\quad
-    \collectionloop{phones}{\csname\collectionloopkey phonesymbol\endcsname\collectionloopitem}%
-    \@ifundefined{@orcid}{}{\quad\href{https://orcid.org/\@orcid}{ORCID: \@orcid}}}\par
-\end{minipage}\hfill
-\begin{minipage}[c]{0.18\textwidth}
-    \raggedleft
-    \includegraphics[width=\linewidth]{CV.JPG}
-\end{minipage}
+    \collectionloop{phones}{\csname\collectionloopkey phonesymbol\endcsname\collectionloopitem}}\par
+    \vspace{0.2em}
+    \addressstyle{\href{https://orcid.org/0009-0002-8653-2368}{\faOrcid~0009-0002-8653-2368}%
+    \quad\href{https://nhuthinh04.github.io/}{\faGlobe~nhuthinh04.github.io}}\par
+\end{center}
 \makeatother
-\par\vspace{1em}
+\vspace{-0.5em}
 
 \section{Introduction}
 My research focuses on the computational design of complex, reconfigurable structures across scales, from Kresling origami and composite laminates to DNA origami. I combine physics-informed machine learning (PIML), nonlinear dynamics, and molecular simulation to understand and inverse-design structures, drawing on the fundamental principles of physics, biology, and engineering. My long-term goal is physics-grounded AI for the design and control of next-generation smart systems.
@@ -105,6 +98,7 @@ My research focuses on the computational design of complex, reconfigurable struc
         \end{itemize}}
 
 \section{Publications}
+\interlinepenalty=10000
 
 \cvitem{}{\textbf{Dual Physics-Informed Neural Networks for Topology Optimization of Laminated Composite Plates under First-Order Shear Deformation Theory}, \underline{Thinh Nguyen Nhu}, Phuong Thao Thai, Sy-Ngoc Nguyen\textsuperscript{*}, Chien Truong-Quoc\textsuperscript{*}; \textit{submitted to a journal}; 29 Dec 2026.}
 
@@ -118,6 +112,7 @@ My research focuses on the computational design of complex, reconfigurable struc
 
 \cvitem{}{\textbf{Dynamic Behavior of Kresling Origami under Harmonic Excitation: A Five-Parameter Energy Framework}, \underline{Thinh Nguyen Nhu}, Chien Truong Quoc*, Thao Thai Phuong*; \textit{The 8th International Conference on Engineering Mechanics and Automation (ICEMA25)}; 14 Nov 2025, [\href{https://doi.org/10.15625/vap.2026.0031}{10.15625/vap.2026.0031}].}
 
+\interlinepenalty=0
 \section{Skills}
 \cvitem{Programming}{Python, PyTorch, JAX, MATLAB/Simulink, C/C++}
 \cvitem{Machine Learning}{Physics-Informed Machine Learning (PIML), Operator Learning, Kolmogorov–Arnold Networks (KAN), Generative Modeling (VAE, Diffusion), CNN, Graph Neural Networks (GNN)}
