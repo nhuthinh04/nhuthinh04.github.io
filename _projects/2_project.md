@@ -8,7 +8,7 @@ category: Origami Metamaterials
 related_publications: true
 ---
 
-**Status:** Published: {% cite nguyen2025dynamic %} · Submitted preprint: {% cite nguyen2026comprehensive %}  
+**Status:** Published: {% cite nguyen2025dynamic %} · Preprint: {% cite nguyen2026comprehensive %}  
 **Affiliation:** Origami Technology Lab, HUST
 
 <div style="width:80%;margin:0 auto">
