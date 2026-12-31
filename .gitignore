@@ -22,3 +22,7 @@ __pycache__/
 
 # Personal reference papers (not part of the site)
 reff/
+
+# Readable text of password-protected posts (see bin/lock_post.py)
+_private/
+_drafts/*.original.md
