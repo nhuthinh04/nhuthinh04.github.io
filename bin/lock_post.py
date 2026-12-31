@@ -4,7 +4,7 @@
 Usage:  python3 bin/lock_post.py 2026-in-review
 Needs:  pip install markdown cryptography
 
-Reads _private/<name>.md (not tracked by git) and writes
+Reads _private/<name>.md and _private/images (not tracked by git) and writes
 assets/json/<name>.locked.json, which the page in _posts decrypts in the browser.
 Run it again after editing the text or to change the password.
 """
@@ -30,6 +30,9 @@ def main():
     if "{{" in body or "{%" in body:
         sys.exit("Unsupported Liquid tag in the text; only relative_url links work.")
     html = markdown.markdown(body, extensions=["tables", "toc", "sane_lists"])
+    # Photos in _private/images are embedded, so they are encrypted with the text.
+    html = re.sub(r'src="images/([\w.-]+)\.jpg"', lambda m: 'src="data:image/jpeg;base64,%s"' % base64.b64encode(
+        (ROOT / "_private" / "images" / f"{m[1]}.jpg").read_bytes()).decode(), html)
     html = html.replace("<table>", '<table class="table table-hover">')
     html = html.replace('<a href="http', '<a target="_blank" rel="noopener" href="http')
 
