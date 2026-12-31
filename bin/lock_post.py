@@ -40,7 +40,7 @@ def main():
     else:
         password = sys.stdin.readline().rstrip("\n")
     if len(password) < 12:
-        sys.exit("Use at least 12 characters: the encrypted file is public and can be attacked offline.")
+        print("Warning: a short password is easy to guess, because the encrypted file is public.")
 
     salt, iv = os.urandom(16), os.urandom(12)
     key = PBKDF2HMAC(hashes.SHA256(), 32, salt, ITERATIONS).derive(password.encode("utf-8"))
